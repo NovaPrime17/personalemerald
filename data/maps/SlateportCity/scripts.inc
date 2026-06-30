@@ -1350,3 +1350,29 @@ SlateportCity_Text_TakingBattleTentChallenge:
 	.string "After all, a tough TRAINER is\n"
 	.string "the perfect fit for the BATTLE TENT!\p"
 	.string "Give it your best effort!$"
+
+SlateportCity_EventScript_TM_Clerk::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart SlateportCity_TM_Pokemart
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+SlateportCity_TM_Pokemart:
+	.2byte ITEM_TM_HONE_CLAWS
+	.2byte ITEM_TM_THUNDER_WAVE
+	.2byte ITEM_TM_STRUGGLE_BUG
+	.2byte ITEM_TM_PSYCH_UP
+	.2byte ITEM_TM_FROST_BREATH
+	.2byte ITEM_TM_ROCK_SLIDE
+	.2byte ITEM_TM_X_SCISSOR
+	.2byte ITEM_TM_ELECTROWEB
+	.2byte ITEM_TM_POISON_JAB
+	.2byte ITEM_TM_SLEEP_TALK
+	.2byte ITEM_TM_FLASH_CANNON
+	pokemartlistend
+

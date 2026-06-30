@@ -49,3 +49,36 @@ MauvilleCity_Mart_Text_DecisionsDetermineBattle:
 	.string "The TRAINER's decisions determine how\n"
 	.string "battles turn out, I think.$"
 
+
+MauvilleCity_Mart_EventScript_TMClerk::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart MauvilleCity_TMMart_Pokemart
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+MauvilleCity_TMMart_Pokemart:
+	.2byte ITEM_TM_VENOSHOCK
+	.2byte ITEM_TM_AERIAL_ACE
+	.2byte ITEM_TM_FACADE
+	.2byte ITEM_TM_LOW_SWEEP
+	.2byte ITEM_TM_ROUND
+	.2byte ITEM_TM_CHARGE_BEAM
+	.2byte ITEM_TM_SKY_DROP
+	.2byte ITEM_TM_SWORDS_DANCE
+	.2byte ITEM_TM_BULLDOZE
+	.2byte ITEM_TM_DRAGON_TAIL
+	.2byte ITEM_TM_U_TURN
+	.2byte ITEM_TM_SUBSTITUTE
+	.2byte ITEM_TM_SNARL
+	.2byte ITEM_TM_DARK_PULSE
+	.2byte ITEM_TM_NATURE_POWER
+	.2byte ITEM_TM_DRAIN_PUNCH
+	.2byte ITEM_TM_DAZZLING_GLEAM
+	pokemartlistend
+
+

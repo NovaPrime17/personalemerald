@@ -29,6 +29,10 @@ LilycoveCity_DepartmentStore_4F_Pokemart_AttackTMs:
 	.2byte ITEM_TM_THUNDER
 	.2byte ITEM_TM_BLIZZARD
 	.2byte ITEM_TM_HYPER_BEAM
+	.2byte ITEM_TM_FOCUS_BLAST
+	.2byte ITEM_TM_GIGA_IMPACT
+	.2byte ITEM_TM_STONE_EDGE
+	.2byte ITEM_TM_TRICK_ROOM
 	pokemartlistend
 
 LilycoveCity_DepartmentStore_4F_EventScript_ClerkRight::
