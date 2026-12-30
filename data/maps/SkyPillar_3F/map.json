@@ -3,6 +3,7 @@
   "name": "SkyPillar_3F",
   "layout": "LAYOUT_SKY_PILLAR_3F",
   "music": "MUS_MT_CHIMNEY",
+  "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SKY_PILLAR",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
@@ -13,21 +14,7 @@
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
-  "object_events": [
-    {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 6,
-      "y": 2,
-      "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_NONE",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_TM_EXPLOSION",
-      "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_ITEM_TM_EXPLOSION"
-    }
-  ],
+  "object_events": [],
   "warp_events": [
     {
       "x": 3,
@@ -52,6 +39,5 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [],
-  "region": "REGION_HOENN"
+  "bg_events": []
 }

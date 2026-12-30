@@ -82,26 +82,3 @@ RustboroCity_Mart_Text_GettingEscapeRopeJustInCase:
 	.string "I just need to use it to get back to\n"
 	.string "the entrance.$"
 
-RustboroCity_Mart_EventScript_Pokemart_TM::
-	pokemart RustboroCity_Mart_Pokemart_TM
-	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
-	release
-	end
-
-	.align 2
-RustboroCity_Mart_Pokemart_TM:
-	.2byte ITEM_TM_FALSE_SWIPE
-	.2byte ITEM_TM_SOLAR_BLADE
-	.2byte ITEM_TM_QUASH
-	.2byte ITEM_TM_EMBARGO
-	.2byte ITEM_TM_PAYBACK
-	.2byte ITEM_TM_NIGHT_SLASH
-	.2byte ITEM_TM_GYRO_BALL
-	.2byte ITEM_TM_DREAM_EATER
-	.2byte ITEM_TM_GRASS_KNOT
-	.2byte ITEM_TM_SWAGGER
-	.2byte ITEM_TM_WILD_CHARGE
-	pokemartlistend
-
-	
-	

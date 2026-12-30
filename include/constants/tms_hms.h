@@ -2,15 +2,15 @@
 #define GUARD_CONSTANTS_TMS_HMS_H
 
 #define FOREACH_TM(F) \
-    F(HONE_CLAWS) \
+    F(FOCUS_PUNCH) \
     F(DRAGON_CLAW) \
-    F(PSYSHOCK) \
+    F(WATER_PULSE) \
     F(CALM_MIND) \
     F(ROAR) \
     F(TOXIC) \
     F(HAIL) \
     F(BULK_UP) \
-    F(VENOSHOCK) \
+    F(BULLET_SEED) \
     F(HIDDEN_POWER) \
     F(SUNNY_DAY) \
     F(TAUNT) \
@@ -20,11 +20,11 @@
     F(LIGHT_SCREEN) \
     F(PROTECT) \
     F(RAIN_DANCE) \
-    F(ROOST) \
+    F(GIGA_DRAIN) \
     F(SAFEGUARD) \
     F(FRUSTRATION) \
     F(SOLAR_BEAM) \
-    F(SMACK_DOWN) \
+    F(IRON_TAIL) \
     F(THUNDERBOLT) \
     F(THUNDER) \
     F(EARTHQUAKE) \
@@ -35,7 +35,7 @@
     F(BRICK_BREAK) \
     F(DOUBLE_TEAM) \
     F(REFLECT) \
-    F(SLUDGE_WAVE) \
+    F(SHOCK_WAVE) \
     F(FLAMETHROWER) \
     F(SLUDGE_BOMB) \
     F(SANDSTORM) \
@@ -44,64 +44,14 @@
     F(AERIAL_ACE) \
     F(TORMENT) \
     F(FACADE) \
-    F(FLAME_CHARGE) \
+    F(SECRET_POWER) \
     F(REST) \
     F(ATTRACT) \
     F(THIEF) \
-    F(LOW_SWEEP) \
-    F(ROUND) \
-    F(ECHOED_VOICE) \
-    F(OVERHEAT) \
     F(STEEL_WING) \
-    F(FOCUS_BLAST) \
-    F(ENERGY_BALL) \
-    F(FALSE_SWIPE) \
-    F(SCALD) \
-    F(SOLAR_BLADE) \
-    F(CHARGE_BEAM) \
-    F(SKY_DROP) \
-    F(INCINERATE) \
-    F(QUASH) \
-    F(WILL_O_WISP) \
-    F(ACROBATICS) \
-    F(EMBARGO) \
-    F(EXPLOSION) \
-    F(SHADOW_CLAW) \
-    F(PAYBACK) \
-    F(RETALIATE) \
-    F(GIGA_IMPACT) \
-    F(ROCK_POLISH) \
-    F(NIGHT_SLASH) \
-    F(STONE_EDGE) \
-    F(VOLT_SWITCH) \
-    F(THUNDER_WAVE) \
-    F(GYRO_BALL) \
-    F(SWORDS_DANCE) \
-    F(STRUGGLE_BUG) \
-    F(PSYCH_UP) \
-    F(BULLDOZE) \
-    F(FROST_BREATH) \
-    F(ROCK_SLIDE) \
-    F(X_SCISSOR) \
-    F(DRAGON_TAIL) \
-    F(ELECTROWEB) \
-    F(POISON_JAB) \
-    F(DREAM_EATER) \
-    F(GRASS_KNOT) \
-    F(SWAGGER) \
-    F(SLEEP_TALK) \
-    F(U_TURN) \
-    F(SUBSTITUTE) \
-    F(FLASH_CANNON) \
-    F(TRICK_ROOM) \
-    F(WILD_CHARGE) \
-    F(SECRET_POWER) \
-    F(SNARL) \
-    F(DARK_PULSE) \
-    F(NATURE_POWER) \
-    F(POWER_UP_PUNCH) \
-    F(DRAIN_PUNCH) \
-    F(DAZZLING_GLEAM) \
+    F(SKILL_SWAP) \
+    F(SNATCH) \
+    F(OVERHEAT)
 
 #define FOREACH_HM(F) \
     F(CUT) \
